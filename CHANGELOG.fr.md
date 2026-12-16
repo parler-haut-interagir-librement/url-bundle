@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=fde5de1f3043ba15fd163b41b7d0f28e4e3fd2fa3f4ff05f9e0553fe7614e039 -->
+<!-- phil-dev source-sha256=c17aab6041301490bba0d1cba99bfcbf250aa4855bb27c6eab10865e9528d9af -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,19 @@ Tous les changements notables de `phil/url-bundle` sont consignés dans ce fichi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.1-alpha - 2026-12-16
 
-La prochaine version est la 0.2.0-alpha.
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `symfony/form` et `symfony/validator` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et
+  `CVE-2026-149616` ; `symfony/validator` `CVE-2026-151738` (élevé).
+
+## 0.2.0-alpha - 2026-12-01
 
 ### Ajouté
 
