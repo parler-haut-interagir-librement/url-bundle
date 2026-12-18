@@ -21,8 +21,9 @@
     "homepage": "https://ph-il.ca",
     "require": {
         "php": ">=8.5",
-        "phil/enums": "^0.3@dev",
-        "phil/url": "^0.2@dev",
+        "ext-filter": "*",
+        "phil/enums": "^0.3@dev || ^0.4@dev",
+        "phil/url": "^0.3@dev",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
         "symfony/form": "^8.2.2",
@@ -62,7 +63,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.2.x-dev"
+            "dev-main": "0.3.x-dev"
         }
     }
 }

@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c17aab6041301490bba0d1cba99bfcbf250aa4855bb27c6eab10865e9528d9af -->
+<!-- phil-dev source-sha256=094590220b483ad8b6966708e9047337cf82cb7495d6b4544ed8839880d48f92 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,29 @@
 Tous les changements notables de `phil/url-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2026-12-18
+
+### Ajouté
+
+- `LinkType`, le champ d'un lien tel qu'un rédacteur le règle, vers et depuis un `Link` : une adresse web, une adresse
+  courriel, un numéro de téléphone, un message texte, ou un genre de l'application — une page, un fichier — par un
+  service qui implémente `LinkKind` ; son texte, une nouvelle fenêtre, un titre, un nom pour les lecteurs d'écran, un
+  téléchargement et une ancre. `link_tag()` l'écrit en balise `<a>` entière, chaque attribut échappé,
+  `rel="noopener noreferrer"` avec une nouvelle fenêtre.
+- `phil_url.trusted_origins` et le service `TrustedRedirects` : un formulaire ne redirige que vers les pages du site
+  lui-même et vers ces origines.
+- `phil_url.locale_origins`, le service `LocaleOrigins` et `canonical_url()` : l'adresse canonique d'une page sur le
+  domaine de sa langue, quel que soit le domaine qui l'a servie.
+- `campaign_url`, les liens du site lui-même marqués des paramètres `utm_*` d'une campagne.
+- `phil_url.public_suffix_list` et le service `PublicSuffixList`, tirés de la liste que l'application tient à jour.
+- L'option `strip_tracking` de `TypedUrlType`, `phil_url.link.strip_tracking` et `phil_url.tracking_parameters` : les
+  paramètres de pistage retirés des adresses gardées.
+
+### Modifié
+
+- Exige `phil/url` 0.3, la version mineure qui sort avec lui, et aucune plus ancienne.
+- Accepte `phil/enums` 0.4, la version mineure qu'ouvre sa branche principale, ainsi que 0.3.
 
 ## 0.2.1-alpha - 2026-12-16
 
