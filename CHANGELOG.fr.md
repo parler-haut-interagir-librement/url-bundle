@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=094590220b483ad8b6966708e9047337cf82cb7495d6b4544ed8839880d48f92 -->
+<!-- phil-dev source-sha256=fa3e4ecb3d41ee099507da74a50caf85e3f0201ed93aa8288abad680cfd73a95 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,20 @@
 Tous les changements notables de `phil/url-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.0-alpha - 2026-12-22
+
+### Ajouté
+
+- `link_tag()` écrit le genre international d'une adresse web dans `data-url-type`, `youtube` ou `mastodon`, la valeur
+  de son `KnownUrlType`, dont la feuille `social.css` de `phil/ux-css` peint l'icône dans la couleur de la marque ; un
+  site web, une adresse courriel ou un numéro de téléphone n'en porte aucun.
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.3.0-alpha - 2026-12-18
 
